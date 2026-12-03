@@ -12,11 +12,11 @@ Heranças
   |
   |
 -------------
-|Cafe
+|Cafe        |
 -------------
-|+misturar()
-|+servir()
-|Cha
+|+misturar()     |
+|+servir()       |
+|Cha             |
 ----------------
 |+misturar()    |
 |+servir()      |
