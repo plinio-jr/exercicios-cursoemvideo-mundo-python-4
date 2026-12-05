@@ -1,12 +1,13 @@
 Desafio 024: Simule uma cafeteira orientada a objetos:
 
-BebidaQuente{abstract}
----------------------
-+preparar()
-+ferver_agua()
-+misturar()
-+servir()
-Heranças
+|BebidaQuente{abstract}|
+-----------------------
+|+preparar()           |
+|+ferver_agua()        |
+|+misturar()           |
+|+servir()             |
+|Heranças              |
+-----------------------
 ^^^^^^
 ------
   |
