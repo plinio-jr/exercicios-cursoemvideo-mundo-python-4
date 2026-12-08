@@ -12,7 +12,7 @@ Subclasses:                            |         |
 (perimetro/area herancas)              |         |
  ________________________              |         |
 |Quadrado                |             |         |
-|+lado                   | ------------|         |
+|+lado                   | ------------          |
 |------------------------|                       |
 |+perimetro()            |                       |
 |+area()                 |                       |
