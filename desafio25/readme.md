@@ -1,6 +1,6 @@
 Desafio 025: Crie classes capazes de calcular fretes de veiculos diferentes
 
-Transporte{abstract}
+Transporte{abstract}    
 ------------------------
 |+distancia             |
 |+frete                 |
