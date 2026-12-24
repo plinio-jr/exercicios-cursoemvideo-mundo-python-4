@@ -1,5 +1,6 @@
 Desafio 024: Simule uma cafeteira orientada a objetos:
 
+-----------------------
 |BebidaQuente{abstract}|
 -----------------------
 |+preparar()           |
